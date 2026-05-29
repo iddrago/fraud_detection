@@ -246,7 +246,7 @@ Through this project, I learned:
 ## Clone Repository
 
 ```bash
-git clone <your-github-repo-link>
+git clone <https://github.com/iddrago/fraud_detection.git>
 ```
 
 ---
